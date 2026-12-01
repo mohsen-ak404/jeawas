@@ -3,7 +3,9 @@
 A high-fidelity, responsive, right-to-left (RTL) e-commerce storefront UI for **Jeawas Perfume**, engineered directly from a Figma design system using semantic HTML5, modern CSS3, and vanilla JavaScript.
 
 ---
+## Live Demo
 
+**[View Live Storefront Demo](https://mohsen-ak404.github.io/jeawas/)**
 ## Overview
 
 **Jeawas** is a modern Persian perfume and fragrance e-commerce web interface designed with a strong focus on visual precision, clean component hierarchy, and zero external framework overhead. The storefront delivers a unified multi-page shopping experience—from product discovery and filtering to detailed product inspection, editorial blog content, and shared cart management.
