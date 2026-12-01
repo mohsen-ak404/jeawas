@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <title>مطالب آموزشی | عطر جیواز</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body data-page="blog">
+  <a class="skip-link" href="#main">رفتن به محتوای اصلی</a>
+  <header class="site-header" id="home">
+    <div class="site-header__inner shell">
+      <div class="site-header__primary">
+        <a class="site-header__brand" href="index.html" aria-label="عطر جیواز، خانه">
+          <span class="site-header__wordmark">
+            <picture>
+              <source media="(max-width: 56rem)" srcset="assets/jeawaz-header-mobile.png">
+              <img src="assets/jeawaz-header.png" alt="Jeawaz" width="92" height="48">
+            </picture>
+            <span>عطر <em>جیواز</em></span>
+          </span>
+          <img class="icon" src="assets/icon-logo-sparkle.svg" alt="" width="24" height="24">
+        </a>
+        <form class="site-search" action="plp.html" method="get" role="search" id="site-search">
+          <label class="sr-only" for="product-query">جستجوی عطر</label>
+          <input id="product-query" name="q" type="search" placeholder="نام محصول ، دسته محصول ، برند محصول ..." autocomplete="off">
+          <button class="site-search__button" type="submit" aria-label="جستجو"><img class="icon" src="assets/icon-search.svg" alt="" width="24" height="24"><span>جستجو</span></button>
+        </form>
+        <nav class="site-header__links" aria-label="پیوندهای اصلی">
+          <a href="blog.html">مطالب آموزشی</a>
+          <a href="about.html">درباره ما</a>
+          <a href="contact.html">تماس با ما</a>
+        </nav>
+        <div class="site-header__account">
+          <a class="button button--outline site-header__profile" href="profile.html">
+            <img class="icon" src="assets/icon-user.svg" alt="" width="24" height="24"> پروفایل
+          </a>
+          <a class="site-header__cart" href="cart.html" data-cart-link aria-label="سبد خرید شما">
+            <span class="site-header__cart-icon">
+              <picture>
+                <source media="(max-width: 56rem)" srcset="assets/icon-bag.svg">
+                <img class="icon" src="assets/icon-bag-white.svg" alt="" width="24" height="24">
+              </picture>
+            </span>
+            <span class="site-header__cart-copy">
+              <span class="site-header__cart-label">سبد خرید شما</span>
+              <span class="site-header__cart-detail">
+                <span class="site-header__count"><span data-cart-count>۴</span><span class="site-header__count-label"> کالا</span></span>
+                <img class="icon" src="assets/icon-arrow-dark.svg" alt="" width="24" height="24">
+              </span>
+            </span>
+          </a>
+        </div>
+        <button class="site-header__mobile-menu" type="button" data-menu-toggle aria-expanded="false" aria-controls="category-menu" aria-label="دسته بندی ها">
+          <img class="icon" src="assets/icon-category-red.svg" alt="" width="24" height="24">
+        </button>
+      </div>
+      <div class="site-header__secondary">
+        <nav class="site-header__shop-links" aria-label="فروشگاه">
+          <button class="button button--red site-header__categories" type="button" data-menu-toggle aria-expanded="false" aria-controls="category-menu">
+            <img class="icon" src="assets/icon-category-white.svg" alt="" width="24" height="24"> دسته بندی ها <img class="icon" src="assets/icon-chevron-white.svg" alt="" width="24" height="24">
+          </button>
+          <a href="plp.html?sort=popular"><img class="icon" src="assets/icon-warranty.svg" alt="" width="24" height="24"> پرفروش ترین ها</a>
+          <a href="plp.html?sort=newest"><img class="icon" src="assets/icon-tags.svg" alt="" width="24" height="24"> جدیدترین ها</a>
+          <a href="plp.html?offer=1"><img class="icon" src="assets/icon-offer.svg" alt="" width="24" height="24"> تخفیف دار</a>
+        </nav>
+        <div class="site-header__support">
+          <a class="site-header__telephone" href="tel:+98212345678" dir="ltr"><em>۰۲۱</em>–۲۳۴۵۶۷۸</a>
+          <a class="button button--red site-header__support-button" href="tel:+98212345678"><img class="icon" src="assets/icon-phone-white.svg" alt="" width="24" height="24"> پشتیبانی</a>
+        </div>
+      </div>
+      <nav class="category-menu" id="category-menu" aria-label="دسته بندی‌ها" hidden>
+        <a href="plp.html?gender=men">عطرهای مردانه <img class="icon" src="assets/icon-arrow-red.svg" alt="" width="24" height="24"></a>
+        <a href="plp.html?gender=women">عطرهای زنانه <img class="icon" src="assets/icon-arrow-red.svg" alt="" width="24" height="24"></a>
+        <a href="plp.html?gender=unisex">عطرهای مشترک زنانه و مردانه <img class="icon" src="assets/icon-arrow-red.svg" alt="" width="24" height="24"></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="blog-hero shell" aria-labelledby="blog-title">
+      <div class="page-intro page-intro--center">
+        <h1 class="store-title" id="blog-title"><img class="icon" src="assets/icon-logo-sparkle.svg" alt="" width="24" height="24"> تازه‌ترین مطالب <em>وبلاگ جیواز</em> <img class="icon" src="assets/icon-logo-sparkle.svg" alt="" width="24" height="24"></h1>
+        <p>با دنیای عطرها، حرفه‌ای‌تر انتخاب کن.</p>
+      </div>
+      <div class="blog-hero__tiles">
+        <a class="blog-tile blog-tile--story" href="article.html"><img src="assets/article-perfume.jpg" alt="" width="470" height="260"><div><span>آموزشی</span><h2>راهنمای کامل عطرهای جیمی چو</h2></div></a>
+        <a class="blog-tile blog-tile--featured" href="article.html"><img src="assets/promo-signature-photo.png" alt="" width="470" height="260"><div><span>آموزشی</span><h2>راهنمای کامل عطرهای جیمی چو</h2></div></a>
+        <a class="blog-tile blog-tile--wide" href="article.html"><img src="assets/promo-fresh.png" alt="" width="470" height="260"><div><span>آموزشی</span><h2>راهنمای کامل عطرهای جیمی چو</h2></div></a>
+        <a class="blog-tile blog-tile--cover" href="article.html"><img src="assets/article-perfume-cover.png" alt="" width="470" height="260"><div><span>آموزشی</span><h2>راهنمای کامل عطرهای جیمی چو</h2></div></a>
+      </div>
+      <nav class="blog-topics" aria-label="دسته‌بندی مقالات">
+        <a class="button button--outline" href="blog.html#blog-posts" data-blog-filter="">همه مقالات</a>
+        <a class="button button--outline" href="blog.html?topic=learning#blog-posts" data-blog-filter="learning">آموزشی</a>
+        <a class="button button--outline" href="blog.html?topic=guide#blog-posts" data-blog-filter="guide">راهنمای خرید</a>
+        <a class="button button--outline" href="blog.html?topic=notes#blog-posts" data-blog-filter="notes">دنیای رایحه‌ها</a>
+        <a class="button button--outline" href="blog.html?topic=brands#blog-posts" data-blog-filter="brands">برندها</a>
+      </nav>
+    </section>
+    <section class="blog-picks shell" aria-labelledby="blog-picks-title">
+      <h2 class="store-heading" id="blog-picks-title"><em>مقالات منتخب این هفته</em></h2>
+      <ul class="blog-picks__list">
+        <li><a class="blog-pick" href="article.html"><img src="assets/article-spray.png" alt="" width="88" height="88" loading="lazy"><div><small>آموزشی</small><h3>راهنمای کامل عطرهای جیمی چو</h3></div></a></li>
+        <li><a class="blog-pick" href="article.html"><img src="assets/article-pearls.png" alt="" width="88" height="88" loading="lazy"><div><small>راهنمای خرید</small><h3>راهنمای کامل عطرهای جیمی چو</h3></div></a></li>
+        <li><a class="blog-pick" href="article.html"><img src="assets/article-jimmy-choo-detail.png" alt="" width="88" height="88" loading="lazy"><div><small>دنیای رایحه‌ها</small><h3>راهنمای کامل عطرهای جیمی چو</h3></div></a></li>
+        <li><a class="blog-pick" href="article.html"><img src="assets/article-jimmy-choo.png" alt="" width="88" height="88" loading="lazy"><div><small>برندها</small><h3>راهنمای کامل عطرهای جیمی چو</h3></div></a></li>
+      </ul>
+    </section>
+    <section class="blog-posts shell" id="blog-posts" aria-labelledby="blog-posts-title">
+      <div class="page-intro page-intro--center"><h2 class="store-title" id="blog-posts-title"><em>مقالات آموزشی</em> عطر و رایحه</h2><p>مطالب جیواز برای انتخاب و شناخت بهتر عطرها</p></div>
+      <ul class="blog-posts__grid" id="blog-results">
+          <li class="article-card" data-blog-card data-blog-topic="guide">
+            <article>
+              <div class="article-card__media"><img src="assets/promo-fresh.png" alt="" width="280" height="240" loading="lazy"><span class="article-card__tag">راهنمای خرید</span></div>
+              <div class="article-card__copy"><h3>راهنمای کامل عطرهای جیمی چو</h3><p>با رایحه‌های خاص و طراحی لوکس، عطرهای جیمی چو را بهتر بشناسید.</p></div>
+              <footer class="article-card__footer"><time datetime="2024-11-02">۱۲ آبان ۱۴۰۳</time><a class="text-link article-card__read" href="article.html">مطالعه مطلب <img class="icon" src="assets/icon-arrow-red.svg" alt="" width="24" height="24"></a></footer>
+            </article>
+          </li>
+          <li class="article-card" data-blog-card data-blog-topic="learning">
+            <article>
+              <div class="article-card__media"><img src="assets/article-floral.png" alt="" width="280" height="240" loading="lazy"><span class="article-card__tag">آموزشی</span></div>
+              <div class="article-card__copy"><h3>راهنمای کامل عطرهای جیمی چو</h3><p>با رایحه‌های خاص و طراحی لوکس، عطرهای جیمی چو را بهتر بشناسید.</p></div>
+              <footer class="article-card__footer"><time datetime="2024-11-02">۱۲ آبان ۱۴۰۳</time><a class="text-link article-card__read" href="article.html">مطالعه مطلب <img class="icon" src="assets/icon-arrow-red.svg" alt="" width="24" height="24"></a></footer>
+            </article>
+          </li>
+          <li class="article-card" data-blog-card data-blog-topic="notes">
+            <article>
+              <div class="article-card__media"><img src="assets/article-linen.png" alt="" width="280" height="240" loading="lazy"><span class="article-card__tag">دنیای رایحه‌ها</span></div>
+              <div class="article-card__copy"><h3>راهنمای کامل عطرهای جیمی چو</h3><p>با رایحه‌های خاص و طراحی لوکس، عطرهای جیمی چو را بهتر بشناسید.</p></div>
+              <footer class="article-card__footer"><time datetime="2024-11-02">۱۲ آبان ۱۴۰۳</time><a class="text-link article-card__read" href="article.html">مطالعه مطلب <img class="icon" src="assets/icon-arrow-red.svg" alt="" width="24" height="24"></a></footer>
+            </article>
+          </li>
+          <li class="article-card" data-blog-card data-blog-topic="brands">
+            <article>
+              <div class="article-card__media"><img src="assets/article-jimmy-choo.png" alt="" width="280" height="240" loading="lazy"><span class="article-card__tag">برندها</span></div>
+              <div class="article-card__copy"><h3>راهنمای کامل عطرهای جیمی چو</h3><p>با رایحه‌های خاص و طراحی لوکس، عطرهای جیمی چو را بهتر بشناسید.</p></div>
+              <footer class="article-card__footer"><time datetime="2024-11-02">۱۲ آبان ۱۴۰۳</time><a class="text-link article-card__read" href="article.html">مطالعه مطلب <img class="icon" src="assets/icon-arrow-red.svg" alt="" width="24" height="24"></a></footer>
+            </article>
+          </li>
+          <li class="article-card" data-blog-card data-blog-topic="learning">
+            <article>
+              <div class="article-card__media"><img src="assets/article-spray.png" alt="" width="280" height="240" loading="lazy"><span class="article-card__tag">آموزشی</span></div>
+              <div class="article-card__copy"><h3>راهنمای کامل عطرهای جیمی چو</h3><p>با رایحه‌های خاص و طراحی لوکس، عطرهای جیمی چو را بهتر بشناسید.</p></div>
+              <footer class="article-card__footer"><time datetime="2024-11-02">۱۲ آبان ۱۴۰۳</time><a class="text-link article-card__read" href="article.html">مطالعه مطلب <img class="icon" src="assets/icon-arrow-red.svg" alt="" width="24" height="24"></a></footer>
+            </article>
+          </li>
+          <li class="article-card" data-blog-card data-blog-topic="brands">
+            <article>
+              <div class="article-card__media"><img src="assets/article-jimmy-choo.png" alt="" width="280" height="240" loading="lazy"><span class="article-card__tag">برندها</span></div>
+              <div class="article-card__copy"><h3>راهنمای کامل عطرهای جیمی چو</h3><p>با رایحه‌های خاص و طراحی لوکس، عطرهای جیمی چو را بهتر بشناسید.</p></div>
+              <footer class="article-card__footer"><time datetime="2024-11-02">۱۲ آبان ۱۴۰۳</time><a class="text-link article-card__read" href="article.html">مطالعه مطلب <img class="icon" src="assets/icon-arrow-red.svg" alt="" width="24" height="24"></a></footer>
+            </article>
+          </li>
+          <li class="article-card" data-blog-card data-blog-topic="notes">
+            <article>
+              <div class="article-card__media"><img src="assets/article-linen.png" alt="" width="280" height="240" loading="lazy"><span class="article-card__tag">دنیای رایحه‌ها</span></div>
+              <div class="article-card__copy"><h3>راهنمای کامل عطرهای جیمی چو</h3><p>با رایحه‌های خاص و طراحی لوکس، عطرهای جیمی چو را بهتر بشناسید.</p></div>
+              <footer class="article-card__footer"><time datetime="2024-11-02">۱۲ آبان ۱۴۰۳</time><a class="text-link article-card__read" href="article.html">مطالعه مطلب <img class="icon" src="assets/icon-arrow-red.svg" alt="" width="24" height="24"></a></footer>
+            </article>
+          </li>
+          <li class="article-card" data-blog-card data-blog-topic="learning">
+            <article>
+              <div class="article-card__media"><img src="assets/article-perfume.jpg" alt="" width="280" height="240" loading="lazy"><span class="article-card__tag">آموزشی</span></div>
+              <div class="article-card__copy"><h3>راهنمای کامل عطرهای جیمی چو</h3><p>با رایحه‌های خاص و طراحی لوکس، عطرهای جیمی چو را بهتر بشناسید.</p></div>
+              <footer class="article-card__footer"><time datetime="2024-11-02">۱۲ آبان ۱۴۰۳</time><a class="text-link article-card__read" href="article.html">مطالعه مطلب <img class="icon" src="assets/icon-arrow-red.svg" alt="" width="24" height="24"></a></footer>
+            </article>
+          </li>
+          <li class="article-card" data-blog-card data-blog-topic="guide">
+            <article>
+              <div class="article-card__media"><img src="assets/article-spray.png" alt="" width="280" height="240" loading="lazy"><span class="article-card__tag">راهنمای خرید</span></div>
+              <div class="article-card__copy"><h3>راهنمای کامل عطرهای جیمی چو</h3><p>با رایحه‌های خاص و طراحی لوکس، عطرهای جیمی چو را بهتر بشناسید.</p></div>
+              <footer class="article-card__footer"><time datetime="2024-11-02">۱۲ آبان ۱۴۰۳</time><a class="text-link article-card__read" href="article.html">مطالعه مطلب <img class="icon" src="assets/icon-arrow-red.svg" alt="" width="24" height="24"></a></footer>
+            </article>
+          </li>
+          <li class="article-card" data-blog-card data-blog-topic="notes">
+            <article>
+              <div class="article-card__media"><img src="assets/promo-signature-alt.png" alt="" width="280" height="240" loading="lazy"><span class="article-card__tag">دنیای رایحه‌ها</span></div>
+              <div class="article-card__copy"><h3>راهنمای کامل عطرهای جیمی چو</h3><p>با رایحه‌های خاص و طراحی لوکس، عطرهای جیمی چو را بهتر بشناسید.</p></div>
+              <footer class="article-card__footer"><time datetime="2024-11-02">۱۲ آبان ۱۴۰۳</time><a class="text-link article-card__read" href="article.html">مطالعه مطلب <img class="icon" src="assets/icon-arrow-red.svg" alt="" width="24" height="24"></a></footer>
+            </article>
+          </li>
+          <li class="article-card" data-blog-card data-blog-topic="brands">
+            <article>
+              <div class="article-card__media"><img src="assets/article-floral.png" alt="" width="280" height="240" loading="lazy"><span class="article-card__tag">برندها</span></div>
+              <div class="article-card__copy"><h3>راهنمای کامل عطرهای جیمی چو</h3><p>با رایحه‌های خاص و طراحی لوکس، عطرهای جیمی چو را بهتر بشناسید.</p></div>
+              <footer class="article-card__footer"><time datetime="2024-11-02">۱۲ آبان ۱۴۰۳</time><a class="text-link article-card__read" href="article.html">مطالعه مطلب <img class="icon" src="assets/icon-arrow-red.svg" alt="" width="24" height="24"></a></footer>
+            </article>
+          </li>
+          <li class="article-card" data-blog-card data-blog-topic="guide">
+            <article>
+              <div class="article-card__media"><img src="assets/article-pearls.png" alt="" width="280" height="240" loading="lazy"><span class="article-card__tag">راهنمای خرید</span></div>
+              <div class="article-card__copy"><h3>راهنمای کامل عطرهای جیمی چو</h3><p>با رایحه‌های خاص و طراحی لوکس، عطرهای جیمی چو را بهتر بشناسید.</p></div>
+              <footer class="article-card__footer"><time datetime="2024-11-02">۱۲ آبان ۱۴۰۳</time><a class="text-link article-card__read" href="article.html">مطالعه مطلب <img class="icon" src="assets/icon-arrow-red.svg" alt="" width="24" height="24"></a></footer>
+            </article>
+          </li>
+          <li class="article-card" data-blog-card data-blog-topic="notes">
+            <article>
+              <div class="article-card__media"><img src="assets/article-perfume-cover.png" alt="" width="280" height="240" loading="lazy"><span class="article-card__tag">دنیای رایحه‌ها</span></div>
+              <div class="article-card__copy"><h3>راهنمای کامل عطرهای جیمی چو</h3><p>با رایحه‌های خاص و طراحی لوکس، عطرهای جیمی چو را بهتر بشناسید.</p></div>
+              <footer class="article-card__footer"><time datetime="2024-11-02">۱۲ آبان ۱۴۰۳</time><a class="text-link article-card__read" href="article.html">مطالعه مطلب <img class="icon" src="assets/icon-arrow-red.svg" alt="" width="24" height="24"></a></footer>
+            </article>
+          </li>
+          <li class="article-card" data-blog-card data-blog-topic="learning">
+            <article>
+              <div class="article-card__media"><img src="assets/article-jimmy-choo-detail.png" alt="" width="280" height="240" loading="lazy"><span class="article-card__tag">آموزشی</span></div>
+              <div class="article-card__copy"><h3>راهنمای کامل عطرهای جیمی چو</h3><p>با رایحه‌های خاص و طراحی لوکس، عطرهای جیمی چو را بهتر بشناسید.</p></div>
+              <footer class="article-card__footer"><time datetime="2024-11-02">۱۲ آبان ۱۴۰۳</time><a class="text-link article-card__read" href="article.html">مطالعه مطلب <img class="icon" src="assets/icon-arrow-red.svg" alt="" width="24" height="24"></a></footer>
+            </article>
+          </li>
+          <li class="article-card" data-blog-card data-blog-topic="guide">
+            <article>
+              <div class="article-card__media"><img src="assets/article-pearls.png" alt="" width="280" height="240" loading="lazy"><span class="article-card__tag">راهنمای خرید</span></div>
+              <div class="article-card__copy"><h3>راهنمای کامل عطرهای جیمی چو</h3><p>با رایحه‌های خاص و طراحی لوکس، عطرهای جیمی چو را بهتر بشناسید.</p></div>
+              <footer class="article-card__footer"><time datetime="2024-11-02">۱۲ آبان ۱۴۰۳</time><a class="text-link article-card__read" href="article.html">مطالعه مطلب <img class="icon" src="assets/icon-arrow-red.svg" alt="" width="24" height="24"></a></footer>
+            </article>
+          </li>
+          <li class="article-card" data-blog-card data-blog-topic="brands">
+            <article>
+              <div class="article-card__media"><img src="assets/article-linen.png" alt="" width="280" height="240" loading="lazy"><span class="article-card__tag">برندها</span></div>
+              <div class="article-card__copy"><h3>راهنمای کامل عطرهای جیمی چو</h3><p>با رایحه‌های خاص و طراحی لوکس، عطرهای جیمی چو را بهتر بشناسید.</p></div>
+              <footer class="article-card__footer"><time datetime="2024-11-02">۱۲ آبان ۱۴۰۳</time><a class="text-link article-card__read" href="article.html">مطالعه مطلب <img class="icon" src="assets/icon-arrow-red.svg" alt="" width="24" height="24"></a></footer>
+            </article>
+          </li>
+      </ul>
+      <p class="store-empty" data-blog-empty hidden>مقاله‌ای در این دسته پیدا نشد.</p>
+      <nav class="pagination" aria-label="صفحات مقالات" data-pagination hidden></nav>
+    </section>
+
+    <section class="benefits benefits--desktop" aria-label="خدمات فروشگاه">
+      <ul class="benefits__list shell">
+        <li class="benefit benefit--support">
+          <span class="benefit__icon"><img class="icon" src="assets/icon-support.svg" alt="" width="24" height="24"></span>
+          <div class="benefit__copy"><h2>پشتیبانی ۲۴ ساعته</h2><p>پاسخ‌گویی سریع، همیشه آنلاین</p></div>
+        </li>
+        <li class="benefit benefit--exclusive">
+          <span class="benefit__icon"><img class="icon" src="assets/icon-exclusive.svg" alt="" width="24" height="24"></span>
+          <div class="benefit__copy"><h2>محصولات منحصر به فرد</h2><p>رایحه‌هایی خاص و کمیاب</p></div>
+        </li>
+        <li class="benefit benefit--quality">
+          <span class="benefit__icon"><img class="icon" src="assets/icon-quality.svg" alt="" width="24" height="24"></span>
+          <div class="benefit__copy"><h2>تضمین کیفیت</h2><p>اصل بودن با ضمانت</p></div>
+        </li>
+        <li class="benefit benefit--delivery">
+          <span class="benefit__icon"><img class="icon" src="assets/icon-delivery.svg" alt="" width="24" height="24"></span>
+          <div class="benefit__copy"><h2>ارسال به سراسر کشور</h2><p>تحویل سریع، مطمئن، سراسری</p></div>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="store-footer">
+    <div class="site-footer__inner">
+      <section class="site-footer__intro" aria-labelledby="store-footer-title">
+        <img src="assets/jeawaz-footer.png" alt="Jeawaz" width="112" height="68" loading="lazy">
+        <h2 id="store-footer-title">جیواز، دنیای رایحه‌های خاصه</h2>
+        <p>
+          ما اینجاییم تا کمک کنیم عطری رو پیدا کنی که با شخصیتت هم‌صدا باشه.<br>
+          چون باور داریم عطر فقط یک انتخاب روزمره نیست؛ یک امضای شخصیه، بخشی از تو که قبل از گفتن هر کلمه‌ای، دیده و حس می‌شه.<br>
+          در دنیای رایحه‌ها، هر بو یک داستانه. بعضی‌ها خاطره‌ان، بعضی‌ها انگیزه، بعضی‌ها آرامش. و ما در جیواز، همه‌ی این داستان‌ها رو برات جمع کردیم
+        </p>
+      </section>
+      <nav class="site-footer__links" aria-label="پیوندهای فروشگاه">
+        <div class="site-footer__link-group">
+          <h2>عطر فروشی</h2>
+          <div class="site-footer__link-columns">
+            <ul><li><a href="about.html">درباره ما</a></li><li><a href="contact.html#faq">قوانین و مقررات</a></li></ul>
+            <ul><li><a href="contact.html">ارتباط با ما</a></li><li><a href="contact.html">آدرس ها</a></li></ul>
+          </div>
+        </div>
+        <div class="site-footer__link-group">
+          <h2>خدمات ما</h2>
+          <ul><li><a href="plp.html">فروشگاه</a></li><li><a href="blog.html">وبلاگ</a></li></ul>
+        </div>
+        <div class="site-footer__link-group">
+          <h2>فروشگاه</h2>
+          <div class="site-footer__link-columns">
+            <ul><li><a href="plp.html?sort=newest">جدیدترین<br>محصولات</a></li></ul>
+            <ul><li><a href="plp.html?offer=1">محصولات پر تخفیف</a></li><li><a href="plp.html?sort=popular">محصولات پرفروش</a></li></ul>
+          </div>
+        </div>
+      </nav>
+      <div class="site-footer__details" id="store-contact">
+        <div class="site-footer__contact">
+          <div class="site-footer__numbers">
+            <a href="tel:+989136034321" dir="ltr"><small>۰۹۱۳</small> <em>۶۰۳</em>۴۳۲۱</a>
+            <a href="tel:+989136034321" dir="ltr"><small>۰۹۱۳</small> <em>۶۰۳</em>۴۳۲۱</a>
+          </div>
+          <p><b>منتظر صدای گرم شما هستیم !!</b> اگر سوالی داشتید با ما تماس بگیرید</p>
+        </div>
+        <div class="site-footer__trust">
+          <p>به ما اعتماد کنید</p>
+          <div>
+            <img src="assets/trust-blue.png" alt="نشان اعتماد" width="45" height="51" loading="lazy">
+            <img src="assets/trust-gold.png" alt="نشان اعتماد الکترونیکی" width="47" height="49" loading="lazy">
+          </div>
+        </div>
+      </div>
+      <div class="site-footer__legal">
+        <p>تمامی حقوق مادی و معنوی برای این سایت محفوظ می باشد</p>
+        <div class="site-footer__social" aria-label="شبکه‌های اجتماعی">
+          <img class="icon" src="assets/icon-whatsapp.svg" alt="واتس‌اپ" width="27" height="27">
+          <img class="icon" src="assets/icon-instagram.svg" alt="اینستاگرام" width="27" height="27">
+          <img class="icon" src="assets/icon-facebook.svg" alt="فیسبوک" width="27" height="27">
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <nav class="mobile-nav" aria-label="ناوبری موبایل">
+    <a class="mobile-nav__link" href="index.html"><img class="icon" src="assets/icon-home.svg" alt="" width="24" height="24"> خانه</a>
+    <a class="mobile-nav__link" href="plp.html"><img class="icon" src="assets/icon-category-muted.svg" alt="" width="24" height="24"> فروشگاه</a>
+    <a class="mobile-nav__link" href="cart.html" data-cart-link><img class="icon" src="assets/icon-bag-muted.svg" alt="" width="24" height="24"> سبد خرید</a>
+    <a class="mobile-nav__link" href="profile.html"><img class="icon" src="assets/icon-user-muted.svg" alt="" width="24" height="24"> پروفایل</a>
+  </nav>
+  <p class="sr-only" id="shop-status" aria-live="polite"></p>
+</body>
+</html>

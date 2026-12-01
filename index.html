@@ -1,0 +1,955 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="جیواز، دنیای رایحه‌های خاص. عطرهای مردانه، زنانه و مشترک را کشف کنید.">
+  <title>عطر جیواز | فروشگاه عطر</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main">رفتن به محتوای اصلی</a>
+  <header class="site-header" id="home">
+    <div class="site-header__inner shell">
+      <div class="site-header__primary">
+        <a class="site-header__brand" href="index.html" aria-label="عطر جیواز، خانه">
+          <span class="site-header__wordmark">
+            <picture>
+              <source media="(max-width: 56rem)" srcset="assets/jeawaz-header-mobile.png">
+              <img src="assets/jeawaz-header.png" alt="Jeawaz" width="92" height="48">
+            </picture>
+            <span>عطر <em>جیواز</em></span>
+          </span>
+          <img class="icon" src="assets/icon-logo-sparkle.svg" alt="" width="24" height="24">
+        </a>
+        <form class="site-search" action="plp.html" method="get" role="search" id="site-search">
+          <label class="sr-only" for="product-query">جستجوی عطر</label>
+          <input id="product-query" name="q" type="search" placeholder="نام محصول ، دسته محصول ، برند محصول ..." autocomplete="off">
+          <button class="site-search__button" type="submit" aria-label="جستجو"><img class="icon" src="assets/icon-search.svg" alt="" width="24" height="24"><span>جستجو</span></button>
+        </form>
+        <nav class="site-header__links" aria-label="پیوندهای اصلی">
+          <a href="blog.html">مطالب آموزشی</a>
+          <a href="about.html">درباره ما</a>
+          <a href="contact.html">تماس با ما</a>
+        </nav>
+        <div class="site-header__account">
+          <a class="button button--outline site-header__profile" href="profile.html">
+            <img class="icon" src="assets/icon-user.svg" alt="" width="24" height="24"> پروفایل
+          </a>
+          <a class="site-header__cart" href="cart.html" data-cart-link aria-label="سبد خرید شما">
+            <span class="site-header__cart-icon">
+              <picture>
+                <source media="(max-width: 56rem)" srcset="assets/icon-bag.svg">
+                <img class="icon" src="assets/icon-bag-white.svg" alt="" width="24" height="24">
+              </picture>
+            </span>
+            <span class="site-header__cart-copy">
+              <span class="site-header__cart-label">سبد خرید شما</span>
+              <span class="site-header__cart-detail">
+                <span class="site-header__count"><span data-cart-count>۴</span><span class="site-header__count-label"> کالا</span></span>
+                <img class="icon" src="assets/icon-arrow-dark.svg" alt="" width="24" height="24">
+              </span>
+            </span>
+          </a>
+        </div>
+        <button class="site-header__mobile-menu" type="button" data-menu-toggle aria-expanded="false" aria-controls="category-menu" aria-label="دسته بندی ها">
+          <img class="icon" src="assets/icon-category-red.svg" alt="" width="24" height="24">
+        </button>
+      </div>
+      <div class="site-header__secondary">
+        <nav class="site-header__shop-links" aria-label="فروشگاه">
+          <button class="button button--red site-header__categories" type="button" data-menu-toggle aria-expanded="false" aria-controls="category-menu">
+            <img class="icon" src="assets/icon-category-white.svg" alt="" width="24" height="24"> دسته بندی ها <img class="icon" src="assets/icon-chevron-white.svg" alt="" width="24" height="24">
+          </button>
+          <a href="plp.html?sort=popular"><img class="icon" src="assets/icon-warranty.svg" alt="" width="24" height="24"> پرفروش ترین ها</a>
+          <a href="plp.html?sort=newest"><img class="icon" src="assets/icon-tags.svg" alt="" width="24" height="24"> جدیدترین ها</a>
+          <a href="plp.html?offer=1"><img class="icon" src="assets/icon-offer.svg" alt="" width="24" height="24"> تخفیف دار</a>
+        </nav>
+        <div class="site-header__support">
+          <a class="site-header__telephone" href="tel:+98212345678" dir="ltr"><em>۰۲۱</em>–۲۳۴۵۶۷۸</a>
+          <a class="button button--red site-header__support-button" href="tel:+98212345678"><img class="icon" src="assets/icon-phone-white.svg" alt="" width="24" height="24"> پشتیبانی</a>
+        </div>
+      </div>
+      <nav class="category-menu" id="category-menu" aria-label="دسته بندی‌ها" hidden>
+        <a href="plp.html?gender=men">عطرهای مردانه <img class="icon" src="assets/icon-arrow-red.svg" alt="" width="24" height="24"></a>
+        <a href="plp.html?gender=women">عطرهای زنانه <img class="icon" src="assets/icon-arrow-red.svg" alt="" width="24" height="24"></a>
+        <a href="plp.html?gender=unisex">عطرهای مشترک زنانه و مردانه <img class="icon" src="assets/icon-arrow-red.svg" alt="" width="24" height="24"></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-label="معرفی فروشگاه جیواز" data-hero>
+      <div class="hero__track" data-carousel-track dir="ltr" tabindex="0" aria-label="اسلایدهای معرفی">
+        <div class="hero__slide hero__slide--blue" dir="rtl">
+          <div class="hero__art" aria-hidden="true">
+            <picture>
+              <source media="(max-width: 56rem)" srcset="assets/hero-bottle-mobile.png">
+              <img src="assets/hero-arch.png" alt="" width="437" height="633">
+            </picture>
+            <img class="hero__bottle" src="assets/flowerbomb.png" alt="" width="394" height="394">
+          </div>
+          <div class="hero__copy">
+            <p class="hero__title">
+              <span class="hero__intro">با رایحه‌ای متمایز <picture>
+                <source media="(max-width: 56rem)" srcset="assets/icon-hero-sparkle-gold.svg">
+                <img src="assets/icon-hero-sparkle.svg" alt="" width="44" height="44">
+              </picture></span>
+              حضوری<br class="hero__break">
+              به‌یادماندنی بساز
+            </p>
+            <p class="hero__description">وقتی عطرت خاص باشه، تصویرت توی ذهن‌ها موندگار میشه !</p>
+            <div class="hero__actions">
+              <a class="button button--red" href="plp.html?sort=newest">مشاهده محصولات <img class="icon" src="assets/icon-arrow-white.svg" alt="" width="24" height="24"></a>
+              <a class="hero__support" href="tel:+98212345678"><span class="hero__headphones"><img class="icon" src="assets/icon-headphones.svg" alt="" width="24" height="24"></span> دریافت مشاوره</a>
+            </div>
+          </div>
+        </div>
+        <div class="hero__slide hero__slide--featured" dir="rtl" data-featured-slide>
+          <div class="hero__art" aria-hidden="true">
+            <picture>
+              <source media="(max-width: 56rem)" srcset="assets/hero-bottle-mobile.png">
+              <img src="assets/hero-arch.png" alt="" width="437" height="633">
+            </picture>
+            <img class="hero__bottle" src="assets/flowerbomb.png" alt="" width="394" height="394">
+          </div>
+          <div class="hero__copy">
+            <h1 class="hero__title">
+              <span class="hero__intro">با رایحه‌ای متمایز <img src="assets/icon-hero-sparkle.svg" alt="" width="44" height="44"></span>
+              حضوری<br class="hero__break">
+              به‌یادماندنی <span class="hero__finish">بساز</span>
+            </h1>
+            <p class="hero__description">وقتی عطرت خاص باشه، تصویرت توی ذهن‌ها موندگار میشه !</p>
+            <div class="hero__actions">
+              <a class="button button--red" href="plp.html?sort=newest">مشاهده محصولات <img class="icon" src="assets/icon-arrow-white.svg" alt="" width="24" height="24"></a>
+              <a class="hero__support" href="tel:+98212345678"><span class="hero__headphones"><img class="icon" src="assets/icon-headphones.svg" alt="" width="24" height="24"></span> دریافت مشاوره</a>
+            </div>
+          </div>
+        </div>
+        <div class="hero__slide hero__slide--rose" dir="rtl">
+          <div class="hero__art" aria-hidden="true">
+            <picture>
+              <source media="(max-width: 56rem)" srcset="assets/hero-bottle-mobile.png">
+              <img src="assets/hero-arch.png" alt="" width="437" height="633">
+            </picture>
+            <img class="hero__bottle" src="assets/flowerbomb.png" alt="" width="394" height="394">
+          </div>
+          <div class="hero__copy">
+            <p class="hero__title">
+              <span class="hero__intro">با رایحه‌ای متمایز <picture>
+                <source media="(max-width: 56rem)" srcset="assets/icon-hero-sparkle-gold.svg">
+                <img src="assets/icon-hero-sparkle.svg" alt="" width="44" height="44">
+              </picture></span>
+              حضوری<br class="hero__break">
+              به‌یادماندنی بساز
+            </p>
+            <p class="hero__description">وقتی عطرت خاص باشه، تصویرت توی ذهن‌ها موندگار میشه !</p>
+            <div class="hero__actions">
+              <a class="button button--red" href="plp.html?sort=newest">مشاهده محصولات <img class="icon" src="assets/icon-arrow-white.svg" alt="" width="24" height="24"></a>
+              <a class="hero__support" href="tel:+98212345678"><span class="hero__headphones"><img class="icon" src="assets/icon-headphones.svg" alt="" width="24" height="24"></span> دریافت مشاوره</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <button class="carousel-button carousel-button--next" type="button" data-carousel-step="1" aria-label="اسلاید بعدی"><img class="icon" src="assets/icon-arrow-dark.svg" alt="" width="24" height="24"></button>
+      <button class="carousel-button carousel-button--previous" type="button" data-carousel-step="-1" aria-label="اسلاید قبلی"><img class="icon" src="assets/icon-arrow-dark.svg" alt="" width="24" height="24"></button>
+    </section>
+
+    <section class="categories shell" id="categories" aria-labelledby="categories-title">
+      <img class="orchid categories__orchid" src="assets/orchid.png" alt="" width="143" height="140" loading="lazy">
+      <h2 class="section-title" id="categories-title"><em>دسته بندی</em> <img class="icon" src="assets/icon-section-sparkle.svg" alt="" width="24" height="24"> <span>محصولات ما</span></h2>
+      <ul class="categories__list">
+        <li>
+          <a class="category-card category-card--men" href="plp.html?gender=men">
+            <span class="category-card__art">
+              <img src="assets/category-men.png" alt="" width="84" height="107" loading="lazy">
+            </span>
+            <div class="category-card__body">
+              <h3 class="category-card__title">عطرهای <em>مردانه</em></h3>
+              <div class="category-card__meta"><span>۱۸۰ محصول</span> <img class="icon" src="assets/icon-arrow-red.svg" alt="" width="24" height="24"></div>
+            </div>
+          </a>
+        </li>
+        <li>
+          <a class="category-card category-card--women" href="plp.html?gender=women">
+            <span class="category-card__art">
+              <img src="assets/category-women.png" alt="" width="84" height="107" loading="lazy">
+            </span>
+            <div class="category-card__body">
+              <h3 class="category-card__title">عطرهای <em>زنانه</em></h3>
+              <div class="category-card__meta"><span>۱۸۰ محصول</span> <img class="icon" src="assets/icon-arrow-red.svg" alt="" width="24" height="24"></div>
+            </div>
+          </a>
+        </li>
+        <li>
+          <a class="category-card category-card--unisex" href="plp.html?gender=unisex">
+            <span class="category-card__art">
+              <img src="assets/category-unisex.png" alt="" width="84" height="107" loading="lazy">
+            </span>
+            <div class="category-card__body">
+              <h3 class="category-card__title">عطرهای <span class="desktop-only"><em>مشترک</em> زنانه و مردانه</span><span class="mobile-only"><em>یونی سکس</em></span></h3>
+              <div class="category-card__meta"><span>۱۸۰ محصول</span> <img class="icon" src="assets/icon-arrow-red.svg" alt="" width="24" height="24"></div>
+            </div>
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <section class="product-strip product-strip--new" id="new-products" aria-labelledby="new-products-title" data-product-strip>
+      <div class="product-strip__body shell">
+        <div class="section-heading">
+          <div class="section-heading__copy">
+            <h2 class="section-heading__title" id="new-products-title"><em><span class="desktop-only">جدیدترین</span><span class="mobile-only">جدید ترین</span></em> محصولات<span class="mobile-only"> ما</span></h2>
+            <p class="section-heading__subtitle">ترندهای رایحه، همین‌جاست.</p>
+          </div>
+          <div class="section-heading__tools">
+            <div class="filter-pills" role="group" aria-label="فیلتر عطرها">
+              <button class="filter-pills__button" type="button" data-gender-filter="men" aria-pressed="true">مردانه</button>
+              <button class="filter-pills__button" type="button" data-gender-filter="women" aria-pressed="false">زنانه</button>
+            </div>
+            <a class="text-link section-heading__all" href="plp.html">مشاهده همه <img class="icon" src="assets/icon-arrow-red.svg" alt="" width="24" height="24"></a>
+          </div>
+        </div>
+        <div class="product-strip__track">
+          <ul class="product-strip__list" data-carousel-track aria-label="محصولات" tabindex="0">
+            <li class="product-card" data-product="sweet" data-gender="women" data-scent="sweet">
+              <article class="product-card__inner">
+                <picture class="product-card__art">
+                  <source media="(max-width: 56rem)" srcset="assets/perfume-pink-figma.png">
+                  <img src="assets/product-sweet.png" alt="" width="220" height="220" loading="lazy">
+                </picture>
+                <div class="product-card__content">
+                  <div class="product-card__attributes">
+                    <span class="product-card__scent product-card__scent--sweet" title="رایحه شیرین">
+                      <img class="icon" src="assets/icon-scent-sweet.svg" alt="" width="24" height="24">
+                      <span>رایحه شیرین</span>
+                    </span>
+                    <picture class="product-card__gender">
+                      <img src="assets/person-female.png" alt="" width="24" height="24" loading="lazy">
+                    </picture>
+                  </div>
+                  <div class="product-card__description">
+                    <div class="product-card__brand-row">
+                      <bdi class="product-card__brand" dir="ltr">VERSACE</bdi>
+                    </div>
+                    <h3 class="product-card__title">
+                      <a class="product-card__open" href="pdp.html?product=sweet">
+                        <bdi lang="en" dir="ltr">Hugo Just Different</bdi>
+                        <span>هوگو بوس جاست دیفرنت</span>
+                      </a>
+                    </h3>
+                  </div>
+                  <div class="product-card__footer">
+                    <img class="icon" src="assets/icon-arrow-red.svg" alt="" width="24" height="24">
+                    <span class="price"><b>۱,۵۵۰,۰۰۰</b> <small>تومان</small></span>
+                  </div>
+                </div>
+              </article>
+            </li>
+            <li class="product-card" data-product="amber" data-gender="unisex" data-scent="sweet">
+              <article class="product-card__inner">
+                <picture class="product-card__art">
+                  <source media="(max-width: 56rem)" srcset="assets/perfume-amber.png">
+                  <img src="assets/product-amber.png" alt="" width="220" height="220" loading="lazy">
+                </picture>
+                <div class="product-card__content">
+                  <div class="product-card__attributes">
+                    <span class="product-card__scent product-card__scent--sweet" title="رایحه شیرین">
+                      <img class="icon" src="assets/icon-scent-sweet.svg" alt="" width="24" height="24">
+                      <span class="mobile-only">رایحه شیرین</span>
+                    </span>
+                    <picture class="product-card__gender">
+                      <source media="(max-width: 56rem)" srcset="assets/person-female.png">
+                      <img src="assets/person-male.png" alt="" width="24" height="24" loading="lazy">
+                    </picture>
+                  </div>
+                  <div class="product-card__description">
+                    <div class="product-card__brand-row">
+                      <bdi class="product-card__brand" dir="ltr">CHANEL</bdi>
+                      <span class="product-card__original">اورجینال</span>
+                    </div>
+                    <h3 class="product-card__title">
+                      <a class="product-card__open" href="pdp.html?product=amber">
+                        <bdi lang="en" dir="ltr">Tiziana Terenzi</bdi>
+                        <span>شنل اگویست پلاتینیوم</span>
+                      </a>
+                    </h3>
+                  </div>
+                  <div class="product-card__footer">
+                    <img class="icon" src="assets/icon-arrow-red.svg" alt="" width="24" height="24">
+                    <span class="price"><b>۱,۵۵۰,۰۰۰</b> <small>تومان</small></span>
+                  </div>
+                </div>
+              </article>
+            </li>
+            <li class="product-card" data-product="pink" data-gender="men" data-scent="bitter">
+              <article class="product-card__inner">
+                <picture class="product-card__art">
+                  <source media="(max-width: 56rem)" srcset="assets/perfume-pink-figma.png">
+                  <img src="assets/product-pink.png" alt="" width="220" height="220" loading="lazy">
+                </picture>
+                <div class="product-card__content">
+                  <div class="product-card__attributes">
+                    <span class="product-card__scent product-card__scent--bitter" title="رایحه تلخ">
+                      <img class="icon" src="assets/icon-scent-bitter.svg" alt="" width="24" height="24">
+                    </span>
+                    <picture class="product-card__gender">
+                      <source media="(max-width: 56rem)" srcset="assets/person-female.png">
+                      <img src="assets/person-male.png" alt="" width="24" height="24" loading="lazy">
+                    </picture>
+                  </div>
+                  <div class="product-card__description">
+                    <div class="product-card__brand-row">
+                      <bdi class="product-card__brand" dir="ltr">VERSACE</bdi>
+                    </div>
+                    <h3 class="product-card__title">
+                      <a class="product-card__open" href="pdp.html?product=pink">
+                        <bdi lang="en" dir="ltr">Bleu De Chanel Parfum</bdi>
+                        <span>شنل بلو پرفیوم</span>
+                      </a>
+                    </h3>
+                  </div>
+                  <div class="product-card__footer">
+                    <img class="icon" src="assets/icon-arrow-red.svg" alt="" width="24" height="24">
+                    <span class="price"><b>۱,۵۵۰,۰۰۰</b> <small>تومان</small></span>
+                  </div>
+                </div>
+              </article>
+            </li>
+            <li class="product-card" data-product="blue" data-gender="men" data-scent="fresh">
+              <article class="product-card__inner">
+                <picture class="product-card__art">
+                  <source media="(max-width: 56rem)" srcset="assets/perfume-blue.png">
+                  <img src="assets/product-blue.png" alt="" width="220" height="220" loading="lazy">
+                </picture>
+                <div class="product-card__content">
+                  <div class="product-card__attributes">
+                    <span class="product-card__scent product-card__scent--fresh" title="رایحه ملایم">
+                      <img class="icon" src="assets/icon-scent-fresh.svg" alt="" width="24" height="24">
+                    </span>
+                    <picture class="product-card__gender">
+                      <source media="(max-width: 56rem)" srcset="assets/person-female.png">
+                      <img src="assets/person-male.png" alt="" width="24" height="24" loading="lazy">
+                    </picture>
+                  </div>
+                  <div class="product-card__description">
+                    <div class="product-card__brand-row">
+                      <bdi class="product-card__brand" dir="ltr">CHANEL</bdi>
+                      <span class="product-card__original">اورجینال</span>
+                    </div>
+                    <h3 class="product-card__title">
+                      <a class="product-card__open" href="pdp.html?product=blue">
+                        <bdi lang="en" dir="ltr">Tiziana Terenzi</bdi>
+                        <span>شنل اگویست پلاتینیوم</span>
+                      </a>
+                    </h3>
+                  </div>
+                  <div class="product-card__footer">
+                    <img class="icon" src="assets/icon-arrow-red.svg" alt="" width="24" height="24">
+                    <span class="price"><b>۱,۵۵۰,۰۰۰</b> <small>تومان</small></span>
+                  </div>
+                </div>
+              </article>
+            </li>
+          </ul>
+          <button class="carousel-button carousel-button--next" type="button" data-carousel-step="1" aria-label="محصولات بعدی"><img class="icon" src="assets/icon-arrow-dark.svg" alt="" width="24" height="24"></button>
+          <button class="carousel-button carousel-button--previous" type="button" data-carousel-step="-1" aria-label="محصولات قبلی"><img class="icon" src="assets/icon-arrow-dark.svg" alt="" width="24" height="24"></button>
+        </div>
+        <div class="progress-bar product-strip__progress" aria-hidden="true"><span></span></div>
+        <a class="text-link product-strip__all" href="plp.html">مشاهده همه <img class="icon" src="assets/icon-arrow-red.svg" alt="" width="24" height="24"></a>
+      </div>
+    </section>
+
+    <section class="promos" aria-label="پیشنهادهای جیواز">
+      <img class="orchid promos__orchid" src="assets/orchid.png" alt="" width="74" height="72" loading="lazy">
+      <article class="promo-card promo-card--fresh">
+        <div class="promo-card__art" aria-hidden="true"><img src="assets/promo-fresh.png" alt="" width="740" height="493" loading="lazy"></div>
+        <div class="promo-card__content">
+          <h2>هر لحظه، با عطری تازه</h2>
+          <p>جدیدترین عطرهای روز دنیا، مخصوص سلیقه‌ی خاص تو.</p>
+          <a class="promo-card__link" href="plp.html?sort=newest"><span>مشاهده محصولات</span><img class="icon" src="assets/icon-arrow-white.svg" alt="" width="24" height="24"></a>
+        </div>
+      </article>
+      <article class="promo-card promo-card--signature">
+        <picture class="promo-card__art" aria-hidden="true">
+          <source media="(max-width: 56rem)" srcset="assets/promo-signature-mobile.png">
+          <img src="assets/promo-signature.png" alt="" width="694" height="280" loading="lazy">
+        </picture>
+        <div class="promo-card__content">
+          <h2>رایحه‌ای که تو را تعریف می‌کند</h2>
+          <p>با انتخاب عطر مناسب، امضای شخصیتت را بساز</p>
+          <a class="promo-card__link" href="plp.html?sort=popular"><span>مشاهده محصولات</span><img class="icon" src="assets/icon-arrow-white.svg" alt="" width="24" height="24"></a>
+        </div>
+      </article>
+    </section>
+
+    <section class="product-strip product-strip--offers" id="offers" aria-labelledby="offers-title" data-product-strip>
+      <div class="product-strip__body shell">
+        <div class="section-heading">
+          <div class="section-heading__copy">
+            <h2 class="section-heading__title" id="offers-title"><em><span class="desktop-only">پرتخفیف ترین</span><span class="mobile-only">پر تخفیف ترین</span></em> محصولات</h2>
+            <p class="section-heading__subtitle"><span class="desktop-only">پرتخفیف ترین رایحه ها ، همین‌جاست.</span><span class="mobile-only">پر تخفیف ترین رایحه، همین‌جاست.</span></p>
+          </div>
+          <div class="section-heading__tools">
+            <time class="countdown" datetime="PT22H10M59S" dir="ltr" aria-label="۲۲ ساعت، ۱۰ دقیقه و ۵۹ ثانیه">
+              <span>۲۲</span><b aria-hidden="true">:</b><span>۱۰</span><b aria-hidden="true">:</b><span>۵۹</span>
+            </time>
+            <a class="text-link section-heading__all" href="plp.html">مشاهده همه <img class="icon" src="assets/icon-arrow-red.svg" alt="" width="24" height="24"></a>
+          </div>
+        </div>
+        <div class="product-strip__track">
+          <ul class="product-strip__list" data-carousel-track aria-label="محصولات" tabindex="0">
+            <li class="product-card" data-product="sweet" data-gender="women" data-scent="sweet">
+              <article class="product-card__inner">
+                <picture class="product-card__art">
+                  <source media="(max-width: 56rem)" srcset="assets/perfume-pink-figma.png">
+                  <img src="assets/product-sweet.png" alt="" width="220" height="220" loading="lazy">
+                </picture>
+                <div class="product-card__content">
+                  <div class="product-card__attributes">
+                    <span class="product-card__scent product-card__scent--sweet" title="رایحه شیرین">
+                      <img class="icon" src="assets/icon-scent-sweet.svg" alt="" width="24" height="24">
+                      <span>رایحه شیرین</span>
+                    </span>
+                    <picture class="product-card__gender">
+                      <img src="assets/person-female.png" alt="" width="24" height="24" loading="lazy">
+                    </picture>
+                  </div>
+                  <div class="product-card__description">
+                    <div class="product-card__brand-row">
+                      <bdi class="product-card__brand" dir="ltr">VERSACE</bdi>
+                    </div>
+                    <h3 class="product-card__title">
+                      <a class="product-card__open" href="pdp.html?product=sweet">
+                        <bdi lang="en" dir="ltr">Hugo Just Different</bdi>
+                        <span>هوگو بوس جاست دیفرنت</span>
+                      </a>
+                    </h3>
+                  </div>
+                  <div class="product-card__footer">
+                    <img class="icon" src="assets/icon-arrow-red.svg" alt="" width="24" height="24">
+                    <span class="price"><b>۱,۵۵۰,۰۰۰</b> <small>تومان</small></span>
+                  </div>
+                </div>
+              </article>
+            </li>
+            <li class="product-card" data-product="amber" data-gender="unisex" data-scent="sweet">
+              <article class="product-card__inner">
+                <picture class="product-card__art">
+                  <source media="(max-width: 56rem)" srcset="assets/perfume-amber.png">
+                  <img src="assets/product-amber.png" alt="" width="220" height="220" loading="lazy">
+                </picture>
+                <div class="product-card__content">
+                  <div class="product-card__attributes">
+                    <span class="product-card__scent product-card__scent--sweet" title="رایحه شیرین">
+                      <img class="icon" src="assets/icon-scent-sweet.svg" alt="" width="24" height="24">
+                      <span class="mobile-only">رایحه شیرین</span>
+                    </span>
+                    <picture class="product-card__gender">
+                      <source media="(max-width: 56rem)" srcset="assets/person-female.png">
+                      <img src="assets/person-male.png" alt="" width="24" height="24" loading="lazy">
+                    </picture>
+                  </div>
+                  <div class="product-card__description">
+                    <div class="product-card__brand-row">
+                      <bdi class="product-card__brand" dir="ltr">CHANEL</bdi>
+                      <span class="product-card__original">اورجینال</span>
+                    </div>
+                    <h3 class="product-card__title">
+                      <a class="product-card__open" href="pdp.html?product=amber">
+                        <bdi lang="en" dir="ltr">Tiziana Terenzi</bdi>
+                        <span>شنل اگویست پلاتینیوم</span>
+                      </a>
+                    </h3>
+                  </div>
+                  <div class="product-card__footer">
+                    <img class="icon" src="assets/icon-arrow-red.svg" alt="" width="24" height="24">
+                    <span class="price"><b>۱,۵۵۰,۰۰۰</b> <small>تومان</small></span>
+                  </div>
+                </div>
+              </article>
+            </li>
+            <li class="product-card" data-product="pink" data-gender="men" data-scent="bitter">
+              <article class="product-card__inner">
+                <picture class="product-card__art">
+                  <source media="(max-width: 56rem)" srcset="assets/perfume-pink-figma.png">
+                  <img src="assets/product-pink.png" alt="" width="220" height="220" loading="lazy">
+                </picture>
+                <div class="product-card__content">
+                  <div class="product-card__attributes">
+                    <span class="product-card__scent product-card__scent--bitter" title="رایحه تلخ">
+                      <img class="icon" src="assets/icon-scent-bitter.svg" alt="" width="24" height="24">
+                    </span>
+                    <picture class="product-card__gender">
+                      <source media="(max-width: 56rem)" srcset="assets/person-female.png">
+                      <img src="assets/person-male.png" alt="" width="24" height="24" loading="lazy">
+                    </picture>
+                  </div>
+                  <div class="product-card__description">
+                    <div class="product-card__brand-row">
+                      <bdi class="product-card__brand" dir="ltr">VERSACE</bdi>
+                    </div>
+                    <h3 class="product-card__title">
+                      <a class="product-card__open" href="pdp.html?product=pink">
+                        <bdi lang="en" dir="ltr">Bleu De Chanel Parfum</bdi>
+                        <span>شنل بلو پرفیوم</span>
+                      </a>
+                    </h3>
+                  </div>
+                  <div class="product-card__footer">
+                    <img class="icon" src="assets/icon-arrow-red.svg" alt="" width="24" height="24">
+                    <span class="price"><b>۱,۵۵۰,۰۰۰</b> <small>تومان</small></span>
+                  </div>
+                </div>
+              </article>
+            </li>
+            <li class="product-card" data-product="blue" data-gender="men" data-scent="fresh">
+              <article class="product-card__inner">
+                <picture class="product-card__art">
+                  <source media="(max-width: 56rem)" srcset="assets/perfume-blue.png">
+                  <img src="assets/product-blue.png" alt="" width="220" height="220" loading="lazy">
+                </picture>
+                <div class="product-card__content">
+                  <div class="product-card__attributes">
+                    <span class="product-card__scent product-card__scent--fresh" title="رایحه ملایم">
+                      <img class="icon" src="assets/icon-scent-fresh.svg" alt="" width="24" height="24">
+                    </span>
+                    <picture class="product-card__gender">
+                      <source media="(max-width: 56rem)" srcset="assets/person-female.png">
+                      <img src="assets/person-male.png" alt="" width="24" height="24" loading="lazy">
+                    </picture>
+                  </div>
+                  <div class="product-card__description">
+                    <div class="product-card__brand-row">
+                      <bdi class="product-card__brand" dir="ltr">CHANEL</bdi>
+                      <span class="product-card__original">اورجینال</span>
+                    </div>
+                    <h3 class="product-card__title">
+                      <a class="product-card__open" href="pdp.html?product=blue">
+                        <bdi lang="en" dir="ltr">Tiziana Terenzi</bdi>
+                        <span>شنل اگویست پلاتینیوم</span>
+                      </a>
+                    </h3>
+                  </div>
+                  <div class="product-card__footer">
+                    <img class="icon" src="assets/icon-arrow-red.svg" alt="" width="24" height="24">
+                    <span class="price"><b>۱,۵۵۰,۰۰۰</b> <small>تومان</small></span>
+                  </div>
+                </div>
+              </article>
+            </li>
+          </ul>
+          <button class="carousel-button carousel-button--next" type="button" data-carousel-step="1" aria-label="محصولات بعدی"><img class="icon" src="assets/icon-arrow-dark.svg" alt="" width="24" height="24"></button>
+          <button class="carousel-button carousel-button--previous" type="button" data-carousel-step="-1" aria-label="محصولات قبلی"><img class="icon" src="assets/icon-arrow-dark.svg" alt="" width="24" height="24"></button>
+        </div>
+        <a class="text-link product-strip__all" href="plp.html">مشاهده همه <img class="icon" src="assets/icon-arrow-red.svg" alt="" width="24" height="24"></a>
+      </div>
+    </section>
+
+    <section class="scents" aria-labelledby="scents-title" data-carousel>
+      <h2 class="section-title" id="scents-title"><em>هر رایحه</em> <img class="icon" src="assets/icon-section-sparkle.svg" alt="" width="24" height="24"> <span>دنیایی متفاوت</span></h2>
+      <ul class="scents__list" data-carousel-track aria-label="رایحه‌ها" tabindex="0">
+        <li class="scent-card scent-card--featured">
+          <a class="scent-card__link" href="plp.html?scent=bitter">
+            <span class="scent-card__art scent-card__art--pink"><img src="assets/perfume-pink-figma.png" alt="" width="88" height="88" loading="lazy"></span>
+            <div class="scent-card__copy">
+              <h3>رایحه <b>تلخ</b></h3>
+              <div class="scent-card__meta"><span>۲۳۰ محصول</span><img class="icon" src="assets/icon-arrow-dark.svg" alt="" width="24" height="24"></div>
+            </div>
+          </a>
+        </li>
+        <li class="scent-card">
+          <a class="scent-card__link" href="plp.html?scent=sweet">
+            <span class="scent-card__art scent-card__art--pink"><img src="assets/perfume-pink-figma.png" alt="" width="88" height="88" loading="lazy"></span>
+            <div class="scent-card__copy">
+              <h3>رایحه <b>شیرین</b></h3>
+              <div class="scent-card__meta"><span>۲۳۰ محصول</span><img class="icon" src="assets/icon-arrow-dark.svg" alt="" width="24" height="24"></div>
+            </div>
+          </a>
+        </li>
+        <li class="scent-card">
+          <a class="scent-card__link" href="plp.html?scent=fresh">
+            <span class="scent-card__art scent-card__art--blue"><img src="assets/perfume-blue.png" alt="" width="88" height="88" loading="lazy"></span>
+            <div class="scent-card__copy">
+              <h3>رایحه <b>ملایم</b></h3>
+              <div class="scent-card__meta"><span>۲۳۰ محصول</span><img class="icon" src="assets/icon-arrow-dark.svg" alt="" width="24" height="24"></div>
+            </div>
+          </a>
+        </li>
+        <li class="scent-card">
+          <a class="scent-card__link" href="plp.html?scent=bitter">
+            <span class="scent-card__art scent-card__art--amber"><img src="assets/perfume-amber.png" alt="" width="88" height="88" loading="lazy"></span>
+            <div class="scent-card__copy">
+              <h3>رایحه <b>تلخ</b></h3>
+              <div class="scent-card__meta"><span>۲۳۰ محصول</span><img class="icon" src="assets/icon-arrow-dark.svg" alt="" width="24" height="24"></div>
+            </div>
+          </a>
+        </li>
+        <li class="scent-card">
+          <a class="scent-card__link" href="plp.html?scent=cool">
+            <span class="scent-card__art scent-card__art--indigo"><img src="assets/perfume-indigo.png" alt="" width="88" height="88" loading="lazy"></span>
+            <div class="scent-card__copy">
+              <h3>رایحه <b>خنک</b></h3>
+              <div class="scent-card__meta"><span>۲۳۰ محصول</span><img class="icon" src="assets/icon-arrow-dark.svg" alt="" width="24" height="24"></div>
+            </div>
+          </a>
+        </li>
+        <li class="scent-card desktop-only">
+          <a class="scent-card__link" href="plp.html?scent=cool">
+            <span class="scent-card__art scent-card__art--pink"><img src="assets/perfume-pink-figma.png" alt="" width="88" height="88" loading="lazy"></span>
+            <div class="scent-card__copy">
+              <h3>رایحه <b>خنک</b></h3>
+              <div class="scent-card__meta"><span>۲۳۰ محصول</span><img class="icon" src="assets/icon-arrow-dark.svg" alt="" width="24" height="24"></div>
+            </div>
+          </a>
+        </li>
+      </ul>
+      <div class="progress-bar scents__progress" aria-hidden="true"><span></span></div>
+    </section>
+
+    <section class="product-strip product-strip--best" id="bestsellers" aria-labelledby="bestsellers-title" data-product-strip>
+      <div class="product-strip__body shell">
+        <div class="section-heading">
+          <div class="section-heading__copy">
+            <h2 class="section-heading__title" id="bestsellers-title"><em><span class="desktop-only">پرفروش ترین</span><span class="mobile-only">پر فروش ترین</span></em> محصولات<span class="mobile-only"> ما</span></h2>
+            <p class="section-heading__subtitle">رایحه‌هایی که همیشه می‌درخشن</p>
+          </div>
+          <div class="section-heading__tools">
+            <div class="filter-pills" role="group" aria-label="فیلتر عطرها">
+              <button class="filter-pills__button" type="button" data-gender-filter="men" aria-pressed="true">مردانه</button>
+              <button class="filter-pills__button" type="button" data-gender-filter="women" aria-pressed="false">زنانه</button>
+            </div>
+            <a class="text-link section-heading__all" href="plp.html">مشاهده همه <img class="icon" src="assets/icon-arrow-red.svg" alt="" width="24" height="24"></a>
+          </div>
+        </div>
+        <div class="product-strip__track">
+          <ul class="product-strip__list" data-carousel-track aria-label="محصولات" tabindex="0">
+            <li class="product-card" data-product="sweet" data-gender="women" data-scent="sweet">
+              <article class="product-card__inner">
+                <picture class="product-card__art">
+                  <source media="(max-width: 56rem)" srcset="assets/perfume-pink-figma.png">
+                  <img src="assets/product-sweet.png" alt="" width="220" height="220" loading="lazy">
+                </picture>
+                <div class="product-card__content">
+                  <div class="product-card__attributes">
+                    <span class="product-card__scent product-card__scent--sweet" title="رایحه شیرین">
+                      <img class="icon" src="assets/icon-scent-sweet.svg" alt="" width="24" height="24">
+                      <span>رایحه شیرین</span>
+                    </span>
+                    <picture class="product-card__gender">
+                      <img src="assets/person-female.png" alt="" width="24" height="24" loading="lazy">
+                    </picture>
+                  </div>
+                  <div class="product-card__description">
+                    <div class="product-card__brand-row">
+                      <bdi class="product-card__brand" dir="ltr">VERSACE</bdi>
+                    </div>
+                    <h3 class="product-card__title">
+                      <a class="product-card__open" href="pdp.html?product=sweet">
+                        <bdi lang="en" dir="ltr">Hugo Just Different</bdi>
+                        <span>هوگو بوس جاست دیفرنت</span>
+                      </a>
+                    </h3>
+                  </div>
+                  <div class="product-card__footer">
+                    <img class="icon" src="assets/icon-arrow-red.svg" alt="" width="24" height="24">
+                    <span class="price"><b>۱,۵۵۰,۰۰۰</b> <small>تومان</small></span>
+                  </div>
+                </div>
+              </article>
+            </li>
+            <li class="product-card" data-product="amber" data-gender="unisex" data-scent="sweet">
+              <article class="product-card__inner">
+                <picture class="product-card__art">
+                  <source media="(max-width: 56rem)" srcset="assets/perfume-amber.png">
+                  <img src="assets/product-amber.png" alt="" width="220" height="220" loading="lazy">
+                </picture>
+                <div class="product-card__content">
+                  <div class="product-card__attributes">
+                    <span class="product-card__scent product-card__scent--sweet" title="رایحه شیرین">
+                      <img class="icon" src="assets/icon-scent-sweet.svg" alt="" width="24" height="24">
+                      <span class="mobile-only">رایحه شیرین</span>
+                    </span>
+                    <picture class="product-card__gender">
+                      <source media="(max-width: 56rem)" srcset="assets/person-female.png">
+                      <img src="assets/person-male.png" alt="" width="24" height="24" loading="lazy">
+                    </picture>
+                  </div>
+                  <div class="product-card__description">
+                    <div class="product-card__brand-row">
+                      <bdi class="product-card__brand" dir="ltr">CHANEL</bdi>
+                      <span class="product-card__original">اورجینال</span>
+                    </div>
+                    <h3 class="product-card__title">
+                      <a class="product-card__open" href="pdp.html?product=amber">
+                        <bdi lang="en" dir="ltr">Tiziana Terenzi</bdi>
+                        <span>شنل اگویست پلاتینیوم</span>
+                      </a>
+                    </h3>
+                  </div>
+                  <div class="product-card__footer">
+                    <img class="icon" src="assets/icon-arrow-red.svg" alt="" width="24" height="24">
+                    <span class="price"><b>۱,۵۵۰,۰۰۰</b> <small>تومان</small></span>
+                  </div>
+                </div>
+              </article>
+            </li>
+            <li class="product-card" data-product="pink" data-gender="men" data-scent="bitter">
+              <article class="product-card__inner">
+                <picture class="product-card__art">
+                  <source media="(max-width: 56rem)" srcset="assets/perfume-pink-figma.png">
+                  <img src="assets/product-pink.png" alt="" width="220" height="220" loading="lazy">
+                </picture>
+                <div class="product-card__content">
+                  <div class="product-card__attributes">
+                    <span class="product-card__scent product-card__scent--bitter" title="رایحه تلخ">
+                      <img class="icon" src="assets/icon-scent-bitter.svg" alt="" width="24" height="24">
+                    </span>
+                    <picture class="product-card__gender">
+                      <source media="(max-width: 56rem)" srcset="assets/person-female.png">
+                      <img src="assets/person-male.png" alt="" width="24" height="24" loading="lazy">
+                    </picture>
+                  </div>
+                  <div class="product-card__description">
+                    <div class="product-card__brand-row">
+                      <bdi class="product-card__brand" dir="ltr">VERSACE</bdi>
+                    </div>
+                    <h3 class="product-card__title">
+                      <a class="product-card__open" href="pdp.html?product=pink">
+                        <bdi lang="en" dir="ltr">Bleu De Chanel Parfum</bdi>
+                        <span>شنل بلو پرفیوم</span>
+                      </a>
+                    </h3>
+                  </div>
+                  <div class="product-card__footer">
+                    <img class="icon" src="assets/icon-arrow-red.svg" alt="" width="24" height="24">
+                    <span class="price"><b>۱,۵۵۰,۰۰۰</b> <small>تومان</small></span>
+                  </div>
+                </div>
+              </article>
+            </li>
+            <li class="product-card" data-product="blue" data-gender="men" data-scent="fresh">
+              <article class="product-card__inner">
+                <picture class="product-card__art">
+                  <source media="(max-width: 56rem)" srcset="assets/perfume-blue.png">
+                  <img src="assets/product-blue.png" alt="" width="220" height="220" loading="lazy">
+                </picture>
+                <div class="product-card__content">
+                  <div class="product-card__attributes">
+                    <span class="product-card__scent product-card__scent--fresh" title="رایحه ملایم">
+                      <img class="icon" src="assets/icon-scent-fresh.svg" alt="" width="24" height="24">
+                    </span>
+                    <picture class="product-card__gender">
+                      <source media="(max-width: 56rem)" srcset="assets/person-female.png">
+                      <img src="assets/person-male.png" alt="" width="24" height="24" loading="lazy">
+                    </picture>
+                  </div>
+                  <div class="product-card__description">
+                    <div class="product-card__brand-row">
+                      <bdi class="product-card__brand" dir="ltr">CHANEL</bdi>
+                      <span class="product-card__original">اورجینال</span>
+                    </div>
+                    <h3 class="product-card__title">
+                      <a class="product-card__open" href="pdp.html?product=blue">
+                        <bdi lang="en" dir="ltr">Tiziana Terenzi</bdi>
+                        <span>شنل اگویست پلاتینیوم</span>
+                      </a>
+                    </h3>
+                  </div>
+                  <div class="product-card__footer">
+                    <img class="icon" src="assets/icon-arrow-red.svg" alt="" width="24" height="24">
+                    <span class="price"><b>۱,۵۵۰,۰۰۰</b> <small>تومان</small></span>
+                  </div>
+                </div>
+              </article>
+            </li>
+          </ul>
+          <button class="carousel-button carousel-button--next" type="button" data-carousel-step="1" aria-label="محصولات بعدی"><img class="icon" src="assets/icon-arrow-dark.svg" alt="" width="24" height="24"></button>
+          <button class="carousel-button carousel-button--previous" type="button" data-carousel-step="-1" aria-label="محصولات قبلی"><img class="icon" src="assets/icon-arrow-dark.svg" alt="" width="24" height="24"></button>
+        </div>
+        <div class="progress-bar product-strip__progress" aria-hidden="true"><span></span></div>
+        <a class="text-link product-strip__all" href="plp.html">مشاهده همه <img class="icon" src="assets/icon-arrow-red.svg" alt="" width="24" height="24"></a>
+      </div>
+    </section>
+
+    <section class="articles shell" id="articles" aria-labelledby="articles-title">
+      <img class="orchid articles__orchid" src="assets/orchid.png" alt="" width="153" height="149" loading="lazy">
+      <div class="section-heading">
+        <div class="section-heading__copy">
+          <h2 class="section-heading__title" id="articles-title"><em>مقالات</em> آموزشی</h2>
+          <p class="section-heading__subtitle">با دنیای عطرها، حرفه‌ای‌تر انتخاب کن</p>
+        </div>
+        <a class="text-link section-heading__all" href="blog.html">مشاهده همه <img class="icon" src="assets/icon-arrow-red.svg" alt="" width="24" height="24"></a>
+      </div>
+      <ul class="articles__list" id="article-list" aria-label="مقاله‌های آموزشی" tabindex="0">
+        <li class="article-card">
+          <article>
+            <div class="article-card__media">
+              <picture>
+                <source media="(max-width: 56rem)" srcset="assets/article-spray.png">
+                <img src="assets/article-pearls.png" alt="بطری عطر با مرواریدهای سفید" width="280" height="240" loading="lazy">
+              </picture>
+              <span class="article-card__tag">آموزشی</span>
+            </div>
+            <div class="article-card__copy">
+              <h3>راهنمای کامل عطرهای جیمی چو</h3>
+              <p>با رایحه‌های خاص و طراحی لوکس، عطرهای <bdi lang="en">JIMMY</bdi></p>
+            </div>
+            <footer class="article-card__footer">
+              <time datetime="2024-11-02">۱۲ آبان ۱۴۰۳</time>
+              <a class="text-link article-card__read" href="article.html">مطالعه مطلب <img class="icon" src="assets/icon-arrow-red.svg" alt="" width="24" height="24"></a>
+            </footer>
+          </article>
+        </li>
+        <li class="article-card">
+          <article>
+            <div class="article-card__media">
+              <picture>
+                <source media="(max-width: 56rem)" srcset="assets/article-spray.png">
+                <img src="assets/article-linen.png" alt="بطری عطر بر پارچهٔ ساتن" width="280" height="240" loading="lazy">
+              </picture>
+              <span class="article-card__tag">آموزشی</span>
+            </div>
+            <div class="article-card__copy">
+              <h3>راهنمای کامل عطرهای جیمی چو</h3>
+              <p>با رایحه‌های خاص و طراحی لوکس، عطرهای <bdi lang="en">JIMMY</bdi></p>
+            </div>
+            <footer class="article-card__footer">
+              <time datetime="2024-11-02">۱۲ آبان ۱۴۰۳</time>
+              <a class="text-link article-card__read" href="article.html">مطالعه مطلب <img class="icon" src="assets/icon-arrow-red.svg" alt="" width="24" height="24"></a>
+            </footer>
+          </article>
+        </li>
+        <li class="article-card">
+          <article>
+            <div class="article-card__media">
+              <picture>
+                <source media="(max-width: 56rem)" srcset="assets/article-spray.png">
+                <img src="assets/article-floral.png" alt="عطر در کنار شاخهٔ گل" width="280" height="240" loading="lazy">
+              </picture>
+              <span class="article-card__tag">آموزشی</span>
+            </div>
+            <div class="article-card__copy">
+              <h3>راهنمای کامل عطرهای جیمی چو</h3>
+              <p>با رایحه‌های خاص و طراحی لوکس، عطرهای <bdi lang="en">JIMMY</bdi></p>
+            </div>
+            <footer class="article-card__footer">
+              <time datetime="2024-11-02">۱۲ آبان ۱۴۰۳</time>
+              <a class="text-link article-card__read" href="article.html">مطالعه مطلب <img class="icon" src="assets/icon-arrow-red.svg" alt="" width="24" height="24"></a>
+            </footer>
+          </article>
+        </li>
+        <li class="article-card">
+          <article>
+            <div class="article-card__media">
+              <picture>
+                <source media="(max-width: 56rem)" srcset="assets/article-spray.png">
+                <img src="assets/article-spray.png" alt="اسپری عطر در دست" width="280" height="240" loading="lazy">
+              </picture>
+              <span class="article-card__tag">آموزشی</span>
+            </div>
+            <div class="article-card__copy">
+              <h3>راهنمای کامل عطرهای جیمی چو</h3>
+              <p>با رایحه‌های خاص و طراحی لوکس، عطرهای <bdi lang="en">JIMMY</bdi></p>
+            </div>
+            <footer class="article-card__footer">
+              <time datetime="2024-11-02">۱۲ آبان ۱۴۰۳</time>
+              <a class="text-link article-card__read" href="article.html">مطالعه مطلب <img class="icon" src="assets/icon-arrow-red.svg" alt="" width="24" height="24"></a>
+            </footer>
+          </article>
+        </li>
+      </ul>
+      <a class="text-link articles__all" href="blog.html">مشاهده همه <img class="icon" src="assets/icon-arrow-red.svg" alt="" width="24" height="24"></a>
+    </section>
+
+    <section class="benefits" aria-label="خدمات فروشگاه">
+      <ul class="benefits__list shell">
+        <li class="benefit benefit--support">
+          <span class="benefit__icon"><img class="icon" src="assets/icon-support.svg" alt="" width="24" height="24"></span>
+          <div class="benefit__copy"><h2>پشتیبانی ۲۴ ساعته</h2><p>پاسخ‌گویی سریع، همیشه آنلاین</p></div>
+        </li>
+        <li class="benefit benefit--exclusive">
+          <span class="benefit__icon"><img class="icon" src="assets/icon-exclusive.svg" alt="" width="24" height="24"></span>
+          <div class="benefit__copy"><h2>محصولات منحصر به فرد</h2><p>رایحه‌هایی خاص و کمیاب</p></div>
+        </li>
+        <li class="benefit benefit--quality">
+          <span class="benefit__icon"><img class="icon" src="assets/icon-quality.svg" alt="" width="24" height="24"></span>
+          <div class="benefit__copy"><h2>تضمین کیفیت</h2><p>اصل بودن با ضمانت</p></div>
+        </li>
+        <li class="benefit benefit--delivery">
+          <span class="benefit__icon"><img class="icon" src="assets/icon-delivery.svg" alt="" width="24" height="24"></span>
+          <div class="benefit__copy"><h2>ارسال به سراسر کشور</h2><p>تحویل سریع، مطمئن، سراسری</p></div>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="store-footer">
+    <div class="site-footer__inner">
+      <section class="site-footer__intro" aria-labelledby="store-footer-title">
+        <img src="assets/jeawaz-footer.png" alt="Jeawaz" width="112" height="68" loading="lazy">
+        <h2 id="store-footer-title">جیواز، دنیای رایحه‌های خاصه</h2>
+        <p>
+          ما اینجاییم تا کمک کنیم عطری رو پیدا کنی که با شخصیتت هم‌صدا باشه.<br>
+          چون باور داریم عطر فقط یک انتخاب روزمره نیست؛ یک امضای شخصیه، بخشی از تو که قبل از گفتن هر کلمه‌ای، دیده و حس می‌شه.<br>
+          در دنیای رایحه‌ها، هر بو یک داستانه. بعضی‌ها خاطره‌ان، بعضی‌ها انگیزه، بعضی‌ها آرامش. و ما در جیواز، همه‌ی این داستان‌ها رو برات جمع کردیم
+        </p>
+      </section>
+      <nav class="site-footer__links" aria-label="پیوندهای فروشگاه">
+        <div class="site-footer__link-group">
+          <h2>عطر فروشی</h2>
+          <div class="site-footer__link-columns">
+            <ul><li><a href="about.html">درباره ما</a></li><li><a href="contact.html#faq">قوانین و مقررات</a></li></ul>
+            <ul><li><a href="contact.html">ارتباط با ما</a></li><li><a href="contact.html">آدرس ها</a></li></ul>
+          </div>
+        </div>
+        <div class="site-footer__link-group">
+          <h2>خدمات ما</h2>
+          <ul><li><a href="plp.html">فروشگاه</a></li><li><a href="blog.html">وبلاگ</a></li></ul>
+        </div>
+        <div class="site-footer__link-group">
+          <h2>فروشگاه</h2>
+          <div class="site-footer__link-columns">
+            <ul><li><a href="plp.html?sort=newest">جدیدترین<br>محصولات</a></li></ul>
+            <ul><li><a href="plp.html?offer=1">محصولات پر تخفیف</a></li><li><a href="plp.html?sort=popular">محصولات پرفروش</a></li></ul>
+          </div>
+        </div>
+      </nav>
+      <div class="site-footer__details" id="store-contact">
+        <div class="site-footer__contact">
+          <div class="site-footer__numbers">
+            <a href="tel:+989136034321" dir="ltr"><small>۰۹۱۳</small> <em>۶۰۳</em>۴۳۲۱</a>
+            <a href="tel:+989136034321" dir="ltr"><small>۰۹۱۳</small> <em>۶۰۳</em>۴۳۲۱</a>
+          </div>
+          <p><b>منتظر صدای گرم شما هستیم !!</b> اگر سوالی داشتید با ما تماس بگیرید</p>
+        </div>
+        <div class="site-footer__trust">
+          <p>به ما اعتماد کنید</p>
+          <div>
+            <img src="assets/trust-blue.png" alt="نشان اعتماد" width="45" height="51" loading="lazy">
+            <img src="assets/trust-gold.png" alt="نشان اعتماد الکترونیکی" width="47" height="49" loading="lazy">
+          </div>
+        </div>
+      </div>
+      <div class="site-footer__legal">
+        <p>تمامی حقوق مادی و معنوی برای این سایت محفوظ می باشد</p>
+        <div class="site-footer__social" aria-label="شبکه‌های اجتماعی">
+          <img class="icon" src="assets/icon-whatsapp.svg" alt="واتس‌اپ" width="27" height="27">
+          <img class="icon" src="assets/icon-instagram.svg" alt="اینستاگرام" width="27" height="27">
+          <img class="icon" src="assets/icon-facebook.svg" alt="فیسبوک" width="27" height="27">
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <nav class="mobile-nav" aria-label="ناوبری موبایل">
+    <a class="mobile-nav__link" href="index.html" aria-current="page"><img class="icon" src="assets/icon-home.svg" alt="" width="24" height="24"> خانه</a>
+    <a class="mobile-nav__link" href="plp.html"><img class="icon" src="assets/icon-category-muted.svg" alt="" width="24" height="24"> فروشگاه</a>
+    <a class="mobile-nav__link" href="cart.html" data-cart-link><img class="icon" src="assets/icon-bag-muted.svg" alt="" width="24" height="24"> سبد خرید</a>
+    <a class="mobile-nav__link" href="profile.html"><img class="icon" src="assets/icon-user-muted.svg" alt="" width="24" height="24"> پروفایل</a>
+  </nav>
+  <p class="sr-only" id="shop-status" aria-live="polite"></p>
+</body>
+</html>
