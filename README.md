@@ -89,6 +89,16 @@ Jeawas/
 └── README.md           # Project documentation
 
 
+Current Progress & Roadmap
+
+    [x] Landing Page (index.html): Fully implemented and verified against Figma desktop (1512px) and mobile (393px / 320px) frames, including typography, offer copy, and micro-badges.
+
+    [x] Multi-Page Scaffolding & Routing: All 9 inner pages created, linked, and wired to shared header/footer components and script.js.
+
+    [x] Asset Verification: All referenced images and SVG icons exported and verified across all 10 HTML files.
+
+    [ ] Inner Page UI Parity: Replace placeholder <main> sections on inner pages (PLP, PDP, Blog, About, Contact, Cart) with exact 1:1 Figma frame layouts and micro-UI details.
+
 Local Setup & Usage
 
     Clone the repository:
